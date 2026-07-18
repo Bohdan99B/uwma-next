@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="54" viewBox="0 0 250 54" role="img" aria-labelledby="title desc">
+  <title id="title">UWMA</title>
+  <desc id="desc">Ukrainian Waste Management Association</desc>
+  <text x="0" y="33" fill="#005ea8" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900">UWMA</text>
+  <circle cx="94" cy="35" r="4" fill="#f28c28"/>
+  <line x1="109" y1="8" x2="109" y2="46" stroke="#d9e4ec"/>
+  <text x="121" y="18" fill="#667782" font-family="Arial, Helvetica, sans-serif" font-size="9">Ukrainian Waste</text>
+  <text x="121" y="30" fill="#667782" font-family="Arial, Helvetica, sans-serif" font-size="9">Management</text>
+  <text x="121" y="42" fill="#667782" font-family="Arial, Helvetica, sans-serif" font-size="9">Association</text>
+</svg>

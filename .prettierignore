@@ -1,0 +1,9 @@
+.next
+node_modules
+out
+build
+dist
+coverage
+package-lock.json
+public/images/home/eco-bg-video.mp4
+AGENTS.md
